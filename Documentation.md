@@ -1,4 +1,6 @@
-Breakdown2 is a customizable Toolkit App that allows studios to manage the behaviour when referencing PublishedFiles within a DCC Engine. It is meant to be a replacement for the original tk-multi-breakdown Application.
+The Scene Breakdown helps studios manage references and versioning of Shotgun Published Files. Use the Scene Breakdown to manage your scenes references and make sure everything is up to date at all times. 
+
+This app replaces the original tk-multi-breakdown.
 
 **Improvements beyond the original Breakdown App**
 * Ability to manage references in multiple Shotgun Projects
