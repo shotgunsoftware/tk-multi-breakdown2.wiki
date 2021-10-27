@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.1
+
+**Improvements**
+* [SHOT-3823] - Update tk-multi-breakdown2 with new filtering framework.
+* [SHOT-3749] - Update for tk-multi-breakdown2.
+* [SHOT-3869] - Add a message when there is nothing versioned in the scene.
+
 # v0.2.0
 
 * Renames Shotgun to ShotGrid.
