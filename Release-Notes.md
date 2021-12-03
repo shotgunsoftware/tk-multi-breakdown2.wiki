@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.2
+
+**Improvements**
+* [SHOT-3883] - Improved error reporting when pipeline configuration is incorrect.
+* [SHOT-3884] - Improved loader support of non path cached entities.
+
 # v0.2.1
 
 **Improvements**
