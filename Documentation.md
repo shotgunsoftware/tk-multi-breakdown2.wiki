@@ -1,9 +1,9 @@
-The Scene Breakdown 2 helps studios manage references and versioning of Shotgun Published Files. Use the Scene Breakdown 2 to manage your scenes references and make sure everything is up to date at all times. 
+The Scene Breakdown 2 helps studios manage references and versioning of ShotGrid Published Files. Use the Scene Breakdown 2 to manage your scenes references and make sure everything is up to date at all times. 
 
-This app replaces the original tk-multi-breakdown and now uses Shotgun instead of the filesystem.
+This app replaces the original tk-multi-breakdown and now uses ShotGrid instead of the filesystem.
 
 **Improvements beyond the original Breakdown App**
-* Ability to manage references in multiple Shotgun Projects
+* Ability to manage references in multiple ShotGrid Projects
 * Ability to override to a version of a PublishedFile that is not the latest
 * Get version history file information
 * Multiple configurable and scalable viewing styles available
