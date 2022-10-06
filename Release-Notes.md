@@ -3,6 +3,22 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.5
+**2022-Oct-6**
+
+* Add sort role and override data method to return the specific version data for sorting
+* Add time logging for scan scene function
+* Improve time taken to open, refresh and reload the app dialog
+* Multiple FileModel improvements
+* Show Task Status instead of Published File Status in the file item
+* Create the app as a panel that can be docked
+* Ensure filter menu button is turned on/off during model and menu refresh
+* Set up scene operations hooks for Alias and VRED to refresh the app on DCC events
+* Update tk-framework-qtwidgets minimum versino to support new SG icons
+* Multiple UI improvements
+* Implement auto refresh to check for file status updates with option to turn on/off (for performance)
+* Update README for python version support - only 3.7+ moving forward
+
 # v0.2.4
 
 * Documentation cleanup
