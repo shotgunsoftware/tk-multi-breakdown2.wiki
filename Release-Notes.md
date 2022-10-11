@@ -14,7 +14,7 @@ questions about a particular release, don't hesitate to contact our support team
 * Create the app as a panel that can be docked
 * Ensure filter menu button is turned on/off during model and menu refresh
 * Set up scene operations hooks for Alias and VRED to refresh the app on DCC events
-* Update tk-framework-qtwidgets minimum versino to support new SG icons
+* Update tk-framework-qtwidgets minimum version to support new SG icons
 * Multiple UI improvements
 * Implement auto refresh to check for file status updates with option to turn on/off (for performance)
 * Update README for python version support - only 3.7+ moving forward
