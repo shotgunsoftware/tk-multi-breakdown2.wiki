@@ -3,6 +3,21 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.6
+**2023-May-4**
+
+* Changed query flag for gathering references in Maya 
+* Add codeowners file
+* Register display name from settings by @RicardoMusch
+* FileItem background colour by @EfthymisB
+* Improve Performance and Filtering
+* Auto refresh in Maya
+
+### New Contributors
+* @RicardoMusch & @EfthymisB made contributions - thank you both!
+
+**Full Changelog**: https://github.com/shotgunsoftware/tk-multi-breakdown2/compare/v0.2.5...v0.2.6
+
 # v0.2.5
 **2022-Oct-6**
 
