@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.4.0
+**2024-Apr-25**
+
+General app improvements.
+
+**Details**
+
+* Add custom actions to file items defined by the config
+* Filters can be docked in left side panel
+* Add config setting to filter publish history
+
 # v0.3.0
 **2024-Mar-26**
 
@@ -101,3 +112,4 @@ General app improvements and fixes.
 # v0.1.0
 
 * Initial release for a "technical preview" of the application.
+
