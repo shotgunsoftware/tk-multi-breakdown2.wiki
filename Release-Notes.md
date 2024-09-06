@@ -4,6 +4,11 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v0.4.0
+**2024-Sep-6**
+
+* Add config option to specify reference update requires user interaction
+
+# v0.4.0
 **2024-Apr-25**
 
 General app improvements.
